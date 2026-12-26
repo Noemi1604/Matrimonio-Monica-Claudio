@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monica &amp; Claudio, 1 luglio 2027</title>
+<meta name="claude:search" content="Partecipazione di matrimonio digitale interattiva. Si apre toccando il sigillo di ceralacca: la busta verde salvia si schiude ed esce il biglietto.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Monica &amp; Claudio · 1 luglio 2027">
+<meta property="og:description" content="Apri il nostro invito">
+<meta property="og:image" content="https://NOMEUTENTE.github.io/partecipazione/assets/anteprima.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div class="env" id="env">
+    <img class="layer back" src="assets/00_fondo_interno.png" alt="">
+    <div class="card" id="card">
+      <img src="assets/biglietto.jpg" alt="Monica e Claudio, 1 luglio 2027, ore 18:00. Villa Alessi, Via S. Pietro, 6, 35030 Faedo (PD)">
+    </div>
+    <img class="layer pocket" src="assets/01_corpo_busta.png" alt="">
+    <div class="flapwrap">
+      <div class="flap" id="flap">
+        <div class="face">
+          <img class="layer" src="assets/02_patta_esterno.png" alt="">
+          <img class="layer" src="assets/03b_fiori.png" alt="">
+          <img class="layer seal" src="assets/sigillo.png" alt="">
+        </div>
+        <div class="face inside">
+          <img class="layer" src="assets/04_patta_interno.png" alt="">
+          <img class="layer" src="assets/sigillo_retro.png" alt="">
+        </div>
+      </div>
+    </div>
+    <button class="hit" id="open" type="button" aria-label="Apri l’invito: stacca il sigillo M e C"></button>
+  </div>
+  <p class="hint" aria-hidden="true">Apri il nostro invito</p>
+  <nav class="after" id="after">
+    <button type="button" id="enlarge">Ingrandisci</button>
+    <button type="button" id="replay">Rivedi l’invito</button>
+    <a href="https://www.villalessi.it" target="_blank" rel="noopener">Il sito di Villa Alessi</a>
+  </nav>
+</main>
+<dialog id="zoom" aria-label="Invito ingrandito. Tocca per chiudere">
+  <button type="button" aria-label="Chiudi">×</button>
+  <img src="assets/biglietto.jpg" alt="Invito di Monica e Claudio">
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
